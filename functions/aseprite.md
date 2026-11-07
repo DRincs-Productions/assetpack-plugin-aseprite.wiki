@@ -8,10 +8,10 @@
 
 > **aseprite**(`options?`): `AssetPipe`
 
-Defined in: [index.ts:57](https://github.com/DRincs-Productions/assetpack-plugin-aseprite/blob/5ea352fb9fbf3f1da318d5f25db9a09a44b556fc/src/index.ts#L57)
+Defined in: [index.ts:24](https://github.com/DRincs-Productions/assetpack-plugin-aseprite/blob/a90c3c7a2711474beb538f18dc03cade507fb656/src/index.ts#L24)
 
-Converts Aseprite/LibreSprite files into a PNG strip and PixiJS spritesheet
-JSON while AssetPack builds the project.
+Converts Aseprite/LibreSprite (`.ase`, `.aseprite`) and Pixelorama (`.pxo`) files into a PNG
+texture and a PixiJS spritesheet JSON while AssetPack builds the project.
 
 ## Parameters
 

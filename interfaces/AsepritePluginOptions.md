@@ -6,7 +6,7 @@
 
 # Interface: AsepritePluginOptions
 
-Defined in: [index.ts:6](https://github.com/DRincs-Productions/assetpack-plugin-aseprite/blob/5ea352fb9fbf3f1da318d5f25db9a09a44b556fc/src/index.ts#L6)
+Defined in: [index.ts:7](https://github.com/DRincs-Productions/assetpack-plugin-aseprite/blob/a90c3c7a2711474beb538f18dc03cade507fb656/src/index.ts#L7)
 
 ## Properties
 
@@ -14,9 +14,9 @@ Defined in: [index.ts:6](https://github.com/DRincs-Productions/assetpack-plugin-
 
 > `optional` **layerPrefix?**: `string`
 
-Defined in: [index.ts:8](https://github.com/DRincs-Productions/assetpack-plugin-aseprite/blob/5ea352fb9fbf3f1da318d5f25db9a09a44b556fc/src/index.ts#L8)
+Defined in: [index.ts:9](https://github.com/DRincs-Productions/assetpack-plugin-aseprite/blob/a90c3c7a2711474beb538f18dc03cade507fb656/src/index.ts#L9)
 
-Include only raster layers whose names begin with this value.
+Include only pixel layers whose names begin with this value.
 
 ***
 
@@ -24,7 +24,7 @@ Include only raster layers whose names begin with this value.
 
 > `optional` **maxTextureSize?**: `number`
 
-Defined in: [index.ts:14](https://github.com/DRincs-Productions/assetpack-plugin-aseprite/blob/5ea352fb9fbf3f1da318d5f25db9a09a44b556fc/src/index.ts#L14)
+Defined in: [index.ts:15](https://github.com/DRincs-Productions/assetpack-plugin-aseprite/blob/a90c3c7a2711474beb538f18dc03cade507fb656/src/index.ts#L15)
 
 Maximum width of the generated texture. Frames are laid out left to right and wrap to a new
 row when the next frame would exceed this width.
