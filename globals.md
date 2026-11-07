@@ -6,10 +6,8 @@
 
 ## Interfaces
 
-- [AsepriteManifestModOptions](interfaces/AsepriteManifestModOptions.md)
 - [AsepritePluginOptions](interfaces/AsepritePluginOptions.md)
 
 ## Functions
 
 - [aseprite](functions/aseprite.md)
-- [asepriteManifestMod](functions/asepriteManifestMod.md)
