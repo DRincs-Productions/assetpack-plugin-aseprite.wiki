@@ -1,10 +1,8 @@
-[**aseprite-converter**](../index.md)
+[**@drincs/assetpack-plugin-aseprite**](index.md)
 
 ***
 
-[aseprite-converter](../modules.md) / assetpack
-
-# assetpack
+# @drincs/assetpack-plugin-aseprite
 
 ## Interfaces
 
